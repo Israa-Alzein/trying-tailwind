@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-      <p>Welome Home</p>
+      <p className='text-red-500'>Welome Home11</p>
     </>
   )
 }
